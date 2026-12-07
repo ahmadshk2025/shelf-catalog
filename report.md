@@ -1,26 +1,26 @@
 # Catalog report
 
-Generated: 2026-11-30T15:44:05.419Z
+Generated: 2026-12-07T15:43:03.934Z
 
 ## Counts
 
 - Apps in source/apps.json: 559 (519 free, 40 paid)
-- Free apps checked on GitHub this run: 39
-- Free apps taken from the 30-day cache: 480
+- Free apps checked on GitHub this run: 518
+- Free apps taken from the 30-day cache: 1
 - Free apps kept from an older check because GitHub could not be reached: 0
-- **Published apps: 520** (480 free, 40 paid)
-- Dropped: 39
+- **Published apps: 518** (478 free, 40 paid)
+- Dropped: 41
 - Popular apps: 29
-- Websites filled in from winget manifests: 437
+- Websites filled in from winget manifests: 435
 - Sizes filled in (--sizes was off): 0
-- HTTP requests to GitHub: 93, retries: 0, rate-limit waits: 0
+- HTTP requests to GitHub: 2006, retries: 0, rate-limit waits: 0
 - Previously published apps: 520
 
 ### Apps per category
 
 - Browsers: 17
 - Media: 62
-- Dev Tools: 172
+- Dev Tools: 170
 - Gaming: 33
 - Utilities: 174
 - Communication: 28
@@ -28,35 +28,35 @@ Generated: 2026-11-30T15:44:05.419Z
 
 ## Icons
 
-Free apps with an icon file, by where it came from (480 free apps are published):
+Free apps with an icon file, by where it came from (478 free apps are published):
 
 - From source/icons-manual (hand-picked): 0
 - From the winget manifest: 0
-- From the website favicon: 210
-- No icon (letter tile in the app): 270
+- From the website favicon: 217
+- No icon (letter tile in the app): 261
 - Paid apps never get an icon: 40
-- This run: 210 kept from the cache (90-day rule, apps without icon: 30 days), 0 downloaded, 0 download requests, 0 could not be checked and are tried again next run
-- Candidates rejected by the quality gate or safety rules: none; favicons equal to the service default icon: 0
-- Icons folder: 521 KB of 50 MB (files over 200000 bytes are never used)
+- This run: 208 kept from the cache (90-day rule, apps without icon: 30 days), 9 downloaded, 175 download requests, 0 could not be checked and are tried again next run
+- Candidates rejected by the quality gate or safety rules: dimensions: 117, not-png: 32; favicons equal to the service default icon: 0
+- Icons folder: 541 KB of 50 MB (files over 200000 bytes are never used)
+- Favicon default-icon check: ok, SHA-256 59bfe9bc385ad69f
 
 ### The 50 most popular apps without an icon
 
 | Rank | App id | Name | Why there is no icon |
 |---|---|---|---|
-| 3 | vlc | VLC | no icon found on 2026-11-03; tried again after 30 days |
-| 4 | 7zip | 7-Zip | no icon found on 2026-11-03; tried again after 30 days |
-| 7 | spotify | Spotify | no icon found on 2026-11-03; tried again after 30 days |
-| 9 | zoom | Zoom | no icon found on 2026-11-03; tried again after 30 days |
-| 16 | git | Git | no icon found on 2026-11-03; tried again after 30 days |
-| 18 | epic-games | Epic Games | no icon found on 2026-11-03; tried again after 30 days |
-| 20 | slacktechnologies-slack | Slack | no icon found on 2026-11-03; tried again after 30 days |
-| 21 | nodejs-lts | Node.js LTS | no icon found on 2026-11-03; tried again after 30 days |
-| 22 | powertoys | PowerToys | no icon found on 2026-11-03; tried again after 30 days |
-| 25 | everything | Everything | no icon found on 2026-11-03; tried again after 30 days |
-| 26 | qbittorrent-qbittorrent | qBittorrent | no icon found on 2026-11-03; tried again after 30 days |
-| 27 | adobe-acrobat-reader-64-bit | Adobe Acrobat Reader | no icon found on 2026-11-03; tried again after 30 days |
-| 28 | thedocumentfoundation-libreoffice | LibreOffice | no icon found on 2026-11-03; tried again after 30 days |
-| 29 | gimp-gimp-3 | GIMP | no icon found on 2026-11-03; tried again after 30 days |
+| 4 | 7zip | 7-Zip | manifest: no png icon listed; favicon: rejected (16x16 is outside 64..512 pixels) |
+| 7 | spotify | Spotify | manifest: no png icon listed; favicon: rejected (48x48 is outside 64..512 pixels) |
+| 9 | zoom | Zoom | manifest: no png icon listed; favicon: rejected (32x32 is outside 64..512 pixels) |
+| 16 | git | Git | manifest: no png icon listed; favicon: the service has no icon |
+| 18 | epic-games | Epic Games | manifest: no png icon listed; favicon: rejected (48x48 is outside 64..512 pixels) |
+| 20 | slacktechnologies-slack | Slack | manifest: no png icon listed; favicon: rejected (35x34 is outside 64..512 pixels) |
+| 21 | nodejs-lts | Node.js LTS | manifest: no png icon listed; favicon: rejected (32x32 is outside 64..512 pixels) |
+| 22 | powertoys | PowerToys | manifest: no png icon listed; favicon: github.com is a shared site (github.com), its favicon is not the app's logo |
+| 25 | everything | Everything | manifest: no png icon listed; favicon: rejected (32x32 is outside 64..512 pixels) |
+| 26 | qbittorrent-qbittorrent | qBittorrent | manifest: no png icon listed; favicon: rejected (no PNG signature) |
+| 27 | adobe-acrobat-reader-64-bit | Adobe Acrobat Reader | manifest: no png icon listed; favicon: no usable https website |
+| 28 | thedocumentfoundation-libreoffice | LibreOffice | manifest: no png icon listed; favicon: rejected (32x32 is outside 64..512 pixels) |
+| 29 | gimp-gimp-3 | GIMP | manifest: no png icon listed; favicon: the service has no icon |
 
 To fix one, put a PNG at `source/icons-manual/<app id>.png` (see README.md).
 
@@ -80,9 +80,11 @@ To fix one, put a PNG at `source/icons-manual/<app id>.png` (see README.md).
 | doxygen-doxygen | Doxygen | Doxygen.Doxygen | winget id not found: no manifest folder manifests/d/Doxygen/Doxygen |
 | jesseduffield-lazydocker | lazydocker | JesseDuffield.lazydocker | winget id not found: no manifest folder manifests/j/JesseDuffield/lazydocker (similar id exists: JesseDuffield.Lazydocker) |
 | supabase-cli | Supabase CLI | Supabase.CLI | winget id not found: no manifest folder manifests/s/Supabase/CLI |
+| ngrok-ngrok | ngrok | Ngrok.Ngrok | only arm64 installers (version 3.39.13) |
 | microsoft-azuredatastudio | Azure Data Studio | Microsoft.AzureDataStudio | winget id not found: no manifest folder manifests/m/Microsoft/AzureDataStudio |
 | beekeeperstudio-beekeeperstudio | Beekeeper Studio | BeekeeperStudio.BeekeeperStudio | winget id not found: no manifest folder manifests/b/BeekeeperStudio/BeekeeperStudio |
 | thonny-thonny | Thonny | Thonny.Thonny | winget id not found: no manifest folder manifests/t/Thonny/Thonny |
+| codeium-windsurf | Windsurf | Codeium.Windsurf | winget id not found: no manifest folder manifests/c/Codeium/Windsurf |
 | timkosse-filezilla-client | FileZilla | TimKosse.FileZilla.Client | winget id not found: no manifest folder manifests/t/TimKosse/FileZilla/Client |
 | iterate-cyberduck | Cyberduck | iterate.Cyberduck | winget id not found: no manifest folder manifests/i/iterate/Cyberduck (similar id exists: Iterate.Cyberduck) |
 | marticliment-unigetui | UniGetUI | MartiCliment.UniGetUI | winget id not found: no installer manifest in the newest 1 version folder(s) of manifests/m/MartiCliment/UniGetUI |
@@ -112,7 +114,7 @@ To fix one, put a PNG at `source/icons-manual/<app id>.png` (see README.md).
 
 Ids and winget ids are never changed by the script. Only optional fields are filled in:
 
-<details><summary>437 change(s)</summary>
+<details><summary>435 change(s)</summary>
 
 - microsoft-edge: website set from the manifest: https://www.microsoft.com/en-us/edge
 - opera-opera: website set from the manifest: https://www.opera.com/browsers/opera
@@ -233,7 +235,6 @@ Ids and winget ids are never changed by the script. Only optional fields are fil
 - pulumi-pulumi: website set from the manifest: https://www.pulumi.com/
 - gruntwork-terragrunt: website set from the manifest: https://github.com/gruntwork-io/terragrunt/releases/tag/v1.1.6
 - heroku-herokucli: website set from the manifest: https://devcenter.heroku.com/articles/heroku-cli
-- ngrok-ngrok: website set from the manifest: https://ngrok.com/
 - cloudflare-cloudflared: website set from the manifest: https://try.cloudflare.com/
 - microsoft-azure-storageexplorer: website set from the manifest: https://azure.microsoft.com/en-us/features/storage-explorer
 - microsoft-azure-functionscoretools: website set from the manifest: https://github.com/Azure/azure-functions-core-tools
@@ -271,7 +272,6 @@ Ids and winget ids are never changed by the script. Only optional fields are fil
 - godotengine-godotengine: website set from the manifest: https://godotengine.org/download/windows
 - vscodium-vscodium: website set from the manifest: https://vscodium.com/
 - anysphere-cursor: website set from the manifest: https://www.cursor.com/
-- codeium-windsurf: website set from the manifest: https://codeium.com/windsurf
 - zedindustries-zed: website set from the manifest: https://zed.dev/windows
 - lapce-lapce: website set from the manifest: https://lapce.dev/
 - kde-kate: website set from the manifest: https://kate-editor.org/
@@ -398,7 +398,7 @@ Ids and winget ids are never changed by the script. Only optional fields are fil
 - scribus-scribus: website set from the manifest: https://www.scribus.net/
 - freecad-freecad: website set from the manifest: https://www.freecad.org/downloads.php
 - librecad-librecad: website set from the manifest: https://librecad.org/
-- openscad-openscad: website set from the manifest: https://www.openscad.org/
+- openscad-openscad: website set from the manifest: https://openscad.org/
 - ultimaker-cura: website set from the manifest: https://ultimaker.com/software/ultimaker-cura
 - prusa3d-prusaslicer: website set from the manifest: https://www.prusa3d.com/prusaslicer/
 - softfever-orcaslicer: website set from the manifest: https://orcaslicer.com/
@@ -485,7 +485,7 @@ Ids and winget ids are never changed by the script. Only optional fields are fil
 - cloudflare-warp: website set from the manifest: https://one.one.one.one/
 - tailscale-tailscale: website set from the manifest: https://tailscale.com/download
 - henryplusplus-simplewall: website set from the manifest: https://github.com/henrypp/simplewall/releases/tag/v.3.8.7
-- oo-software-shutup10: website set from the manifest: https://www.oo-software.com/products/ShutUp10
+- oo-software-shutup10: website set from the manifest: https://www.oo-software.com/en/shutup10
 - piriform-speccy: website set from the manifest: https://www.ccleaner.com/speccy
 - cpuid-cpu-z: website set from the manifest: https://www.cpuid.com/softwares/cpu-z.html
 - cpuid-hwmonitor: website set from the manifest: https://www.cpuid.com/softwares/hwmonitor.html
@@ -556,7 +556,8 @@ Ids and winget ids are never changed by the script. Only optional fields are fil
 
 ## Published before, missing now
 
-None.
+- ngrok-ngrok
+- codeium-windsurf
 
 ## Warnings
 
