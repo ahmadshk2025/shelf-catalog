@@ -1,20 +1,20 @@
 # Catalog report
 
-Generated: 2026-12-07T15:43:03.934Z
+Generated: 2026-12-14T21:10:26.988Z
 
 ## Counts
 
 - Apps in source/apps.json: 559 (519 free, 40 paid)
-- Free apps checked on GitHub this run: 518
-- Free apps taken from the 30-day cache: 1
+- Free apps checked on GitHub this run: 41
+- Free apps taken from the 30-day cache: 478
 - Free apps kept from an older check because GitHub could not be reached: 0
 - **Published apps: 518** (478 free, 40 paid)
 - Dropped: 41
 - Popular apps: 29
 - Websites filled in from winget manifests: 435
 - Sizes filled in (--sizes was off): 0
-- HTTP requests to GitHub: 2006, retries: 0, rate-limit waits: 0
-- Previously published apps: 520
+- HTTP requests to GitHub: 99, retries: 0, rate-limit waits: 0
+- Previously published apps: 518
 
 ### Apps per category
 
@@ -35,28 +35,27 @@ Free apps with an icon file, by where it came from (478 free apps are published)
 - From the website favicon: 217
 - No icon (letter tile in the app): 261
 - Paid apps never get an icon: 40
-- This run: 208 kept from the cache (90-day rule, apps without icon: 30 days), 9 downloaded, 175 download requests, 0 could not be checked and are tried again next run
-- Candidates rejected by the quality gate or safety rules: dimensions: 117, not-png: 32; favicons equal to the service default icon: 0
+- This run: 217 kept from the cache (90-day rule, apps without icon: 30 days), 0 downloaded, 0 download requests, 0 could not be checked and are tried again next run
+- Candidates rejected by the quality gate or safety rules: none; favicons equal to the service default icon: 0
 - Icons folder: 541 KB of 50 MB (files over 200000 bytes are never used)
-- Favicon default-icon check: ok, SHA-256 59bfe9bc385ad69f
 
 ### The 50 most popular apps without an icon
 
 | Rank | App id | Name | Why there is no icon |
 |---|---|---|---|
-| 4 | 7zip | 7-Zip | manifest: no png icon listed; favicon: rejected (16x16 is outside 64..512 pixels) |
-| 7 | spotify | Spotify | manifest: no png icon listed; favicon: rejected (48x48 is outside 64..512 pixels) |
-| 9 | zoom | Zoom | manifest: no png icon listed; favicon: rejected (32x32 is outside 64..512 pixels) |
-| 16 | git | Git | manifest: no png icon listed; favicon: the service has no icon |
-| 18 | epic-games | Epic Games | manifest: no png icon listed; favicon: rejected (48x48 is outside 64..512 pixels) |
-| 20 | slacktechnologies-slack | Slack | manifest: no png icon listed; favicon: rejected (35x34 is outside 64..512 pixels) |
-| 21 | nodejs-lts | Node.js LTS | manifest: no png icon listed; favicon: rejected (32x32 is outside 64..512 pixels) |
-| 22 | powertoys | PowerToys | manifest: no png icon listed; favicon: github.com is a shared site (github.com), its favicon is not the app's logo |
-| 25 | everything | Everything | manifest: no png icon listed; favicon: rejected (32x32 is outside 64..512 pixels) |
-| 26 | qbittorrent-qbittorrent | qBittorrent | manifest: no png icon listed; favicon: rejected (no PNG signature) |
-| 27 | adobe-acrobat-reader-64-bit | Adobe Acrobat Reader | manifest: no png icon listed; favicon: no usable https website |
-| 28 | thedocumentfoundation-libreoffice | LibreOffice | manifest: no png icon listed; favicon: rejected (32x32 is outside 64..512 pixels) |
-| 29 | gimp-gimp-3 | GIMP | manifest: no png icon listed; favicon: the service has no icon |
+| 4 | 7zip | 7-Zip | no icon found on 2026-12-07; tried again after 30 days |
+| 7 | spotify | Spotify | no icon found on 2026-12-07; tried again after 30 days |
+| 9 | zoom | Zoom | no icon found on 2026-12-07; tried again after 30 days |
+| 16 | git | Git | no icon found on 2026-12-07; tried again after 30 days |
+| 18 | epic-games | Epic Games | no icon found on 2026-12-07; tried again after 30 days |
+| 20 | slacktechnologies-slack | Slack | no icon found on 2026-12-07; tried again after 30 days |
+| 21 | nodejs-lts | Node.js LTS | no icon found on 2026-12-07; tried again after 30 days |
+| 22 | powertoys | PowerToys | no icon found on 2026-12-07; tried again after 30 days |
+| 25 | everything | Everything | no icon found on 2026-12-07; tried again after 30 days |
+| 26 | qbittorrent-qbittorrent | qBittorrent | no icon found on 2026-12-07; tried again after 30 days |
+| 27 | adobe-acrobat-reader-64-bit | Adobe Acrobat Reader | no icon found on 2026-12-07; tried again after 30 days |
+| 28 | thedocumentfoundation-libreoffice | LibreOffice | no icon found on 2026-12-07; tried again after 30 days |
+| 29 | gimp-gimp-3 | GIMP | no icon found on 2026-12-07; tried again after 30 days |
 
 To fix one, put a PNG at `source/icons-manual/<app id>.png` (see README.md).
 
@@ -556,8 +555,7 @@ Ids and winget ids are never changed by the script. Only optional fields are fil
 
 ## Published before, missing now
 
-- ngrok-ngrok
-- codeium-windsurf
+None.
 
 ## Warnings
 

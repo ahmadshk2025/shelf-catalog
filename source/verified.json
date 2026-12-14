@@ -1911,8 +1911,8 @@
   },
   "google-chrome": {
     "wingetId": "Google.Chrome",
-    "version": "157.0.8103.39",
-    "checkedAt": "2026-11-09T05:26:35.726Z",
+    "version": "159.0.8154.59",
+    "checkedAt": "2026-12-14T21:10:26.988Z",
     "website": "https://www.google.com/chrome/",
     "arch": [
       "x86",
