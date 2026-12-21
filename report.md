@@ -1,19 +1,19 @@
 # Catalog report
 
-Generated: 2026-12-14T21:10:26.988Z
+Generated: 2026-12-21T11:59:36.765Z
 
 ## Counts
 
 - Apps in source/apps.json: 559 (519 free, 40 paid)
-- Free apps checked on GitHub this run: 41
-- Free apps taken from the 30-day cache: 478
+- Free apps checked on GitHub this run: 40
+- Free apps taken from the 30-day cache: 479
 - Free apps kept from an older check because GitHub could not be reached: 0
 - **Published apps: 518** (478 free, 40 paid)
 - Dropped: 41
 - Popular apps: 29
 - Websites filled in from winget manifests: 435
 - Sizes filled in (--sizes was off): 0
-- HTTP requests to GitHub: 99, retries: 0, rate-limit waits: 0
+- HTTP requests to GitHub: 95, retries: 0, rate-limit waits: 0
 - Previously published apps: 518
 
 ### Apps per category
